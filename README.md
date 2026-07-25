@@ -115,7 +115,10 @@ To leverage data analytics to solve business problems and contribute to organiza
 
 “Without data, you’re just another person with an opinion.” — W. Edwards Deming
 
-## 🌐 Portfolio
+## 🌐 My Portfolio
 
-View My Portfolio
+📊 View my complete Data Analytics Portfolio
+
+➡️ https://gamma.app/docs/Nwoye-Stella-Ifeyinwa-l7mkumbu7e6v09c
+
 ⭐ Thanks for visiting my GitHub profile!
